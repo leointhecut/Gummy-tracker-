@@ -1,0 +1,6 @@
+{
+  "name": "Gummy Tracker",
+  "description": "cGMP Gummy Production Step-by-Step Tracker, Dual-Verification Audit System, Multi-Line Shift Scheduler, and Printable Packet Generator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

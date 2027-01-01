@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Gummy Tracker</string>
+    <string name="cd_app_logo">Gummy Tracker logo</string>
+    <string name="cd_lock_status">Toggle manager PIN lock</string>
+    <string name="cd_theme_toggle">Toggle dark or light theme</string>
+    <string name="cd_print_document">Print or save as PDF</string>
+    <string name="cd_export_file">Export file</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_move_up">Move step up</string>
+    <string name="cd_move_down">Move step down</string>
+    <string name="cd_stamp_time">Stamp current time</string>
+</resources>
